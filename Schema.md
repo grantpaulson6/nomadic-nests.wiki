@@ -1,6 +1,6 @@
 ### Schema
 
-## Profile
+## User Profile
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
