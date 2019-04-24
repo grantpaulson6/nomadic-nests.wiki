@@ -6,3 +6,4 @@ Nomadic Nests Live
 * [MVP List](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/MVP-List)
 * [Schema](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/Schema)
 * [Sample State](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/Frontend-Routes-and-Components)
