@@ -7,3 +7,4 @@ Nomadic Nests Live
 * [Schema](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/Schema)
 * [Sample State](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/Frontend-Routes-and-Components)
+* [Backend Routes](https://github.com/grantpaulson6/nomadic-nests-full-stack-project/wiki/Backend-Routes)
