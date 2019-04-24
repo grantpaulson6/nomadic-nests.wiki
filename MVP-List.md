@@ -6,3 +6,8 @@
 4. ### Reviews
 5. ### Search functionality for listings, including map display
 6. ### User/Host profiles
+
+bonus features:
+* infinite scroll
+* toggle map
+* carosel picture thumbnails
