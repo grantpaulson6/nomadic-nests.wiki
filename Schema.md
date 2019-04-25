@@ -33,7 +33,7 @@ max_guests | integer
 num_beds | integer
 num_bathrooms | integer
 street_address | text
-city | text
+location | text
 zip_code | integer
 lat | float
 lon | float
