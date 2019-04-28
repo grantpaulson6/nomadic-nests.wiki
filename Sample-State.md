@@ -7,6 +7,7 @@
         username: 'San Buena Ventura',
         firstname: 'Junipero',
         lastname: 'Serra',
+        email: 'bythebeach@yahoo.com',
         about: 'I would like to host you in my mission'
       }
       126: {
@@ -14,6 +15,7 @@
         username: 'Santa Rosa',
         firstname: 'Ferdinand',
         lastname: 'Magellin',
+        email: 'sailsUP@gmail.com',
         about: 'I found this cute bay while I was sailing'
       }
     },
