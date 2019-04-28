@@ -76,7 +76,9 @@
       dates: {
         startDate: 5/31/2019,
         endDate: 6/2/2019
-      }
+      },
+      guests: 3,
+      price: 200
     }
   },
   errors: {
