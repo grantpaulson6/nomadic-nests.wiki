@@ -6,14 +6,16 @@
 | ----------- | --------- | ------- |
 id | integer | not null, primary key
 username | text | not null, unique, indexed
-password_digest | text | not null
-session_token | text | not null
-first_name | text | not null
-last_name | text | not null
-email | text | not null, unique, indexed
-gender | text | inclusion (male, female, other)
+password_digest | string | not null
+session_token | string | not null
+first_name | string | not null
+last_name | string | not null
+email | string | not null, unique, indexed
+gender | string | inclusion (male, female, other)
 birthdate | date
 about | text
+created_at | datetime | not null
+updated_at | datetime | not null
 
 * has_many bookings
 * has_many nests through bookings
@@ -26,15 +28,15 @@ about | text
 ## Listings
 | column name | data type | details |
 | ----------- | --------- | ------- |
-title | text | not null, unique, indexed
+title | string | not null, unique, indexed
 price | float | not null
 description | text
 owner_id | integer | not null
 max_guests | integer
 num_beds | integer
 num_bathrooms | integer
-street_address | text
-location | text
+street_address | string
+location | string
 zip_code | integer
 lat | float
 lon | float
