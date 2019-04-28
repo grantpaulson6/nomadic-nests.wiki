@@ -28,6 +28,7 @@ updated_at | datetime | not null
 ## Listings
 | column name | data type | details |
 | ----------- | --------- | ------- |
+id | integer | not null, primary key
 title | string | not null, unique, indexed
 price | float | not null
 description | text
@@ -47,6 +48,7 @@ lon | float
 ## Bookings
 | column name | data type | details |
 | ----------- | --------- | ------- |
+id | integer | not null, primary key
 listing_id | integer | not null
 nomad_id | integer | not null
 start_date | date | not null
@@ -58,26 +60,14 @@ end_date | date | not null
 ## Reviews (of listings)
 | column name | data type | details |
 | ----------- | --------- | ------- |
+id | integer | not null, primary key
 author_id | integer | not null
 listing_id | integer | not null
-score | integer | not null, inclusion (0 , 1, 2, 3, 4, 5)
+score | integer | not null, inclusion (0, 1, 2, 3, 4, 5)
 review | text | not null, min characters
 
 * combo index author_id/listing_id, unique true
 * belongs_to author
 * belongs_to listing
-
-## Reviews (of users)
-| column name | data type | details |
-| ----------- | --------- | ------- |
-author_id | integer | not null
-nomad_id | integer | not null
-score | integer | not null, inclusion (0 , 1, 2, 3, 4, 5)
-review | text | not null, min characters
-
-* combo index author_id/nomad_id, unique true
-* belongs_to author
-* belongs_to nomad
-
 
 
