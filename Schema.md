@@ -7,7 +7,7 @@
 id | integer | not null, primary key
 username | text | not null, unique, indexed
 password_digest | string | not null
-session_token | string | not null
+session_token | string | not null, unique, indexed
 first_name | string | not null
 last_name | string | not null
 email | string | not null, unique, indexed
