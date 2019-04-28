@@ -54,7 +54,7 @@
       1000: {
         id: 1000,
         author_id: 200,
-        listing_id: 121,
+        reviewable: ???,
         score: 4,
         review: 'It was delightful!'
       }
@@ -72,6 +72,10 @@
           lat: 37.17543,
           lng: 127.274532
         }
+      },
+      dates: {
+        startDate: 5/31/2019,
+        endDate: 6/2/2019
       }
     }
   },
