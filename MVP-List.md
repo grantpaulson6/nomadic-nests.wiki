@@ -2,9 +2,9 @@
 
 1. ### User Authentication
 2. ### Listings
-3. ### Bookings
-4. ### Reviews
-5. ### Search functionality for listings, including map display
+3. ### Search functionality for listings, including map display
+4. ### Bookings
+5. ### Reviews
 6. ### User/Host profiles
 
 bonus features:
