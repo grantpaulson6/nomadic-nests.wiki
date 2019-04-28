@@ -67,12 +67,11 @@ end_date | date | not null
 | ----------- | --------- | ------- |
 id | integer | not null, primary key
 author_id | integer | not null
-reviewable_id | integer | not null
-reviewable_type | string | not null
+reviewable | reference | not null, polymorphic, indexed
 score | integer | not null, inclusion (0, 1, 2, 3, 4, 5)
 review | text | not null, min characters
 
-* add_index reviews, [reviewable_type, reviewable_id], unique true
+* references :reviewable, polymorphic: true, index: true
 * belongs_to author
 * belongs_to reviewable, polymorphic: true
 
