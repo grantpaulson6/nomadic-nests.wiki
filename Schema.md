@@ -17,12 +17,15 @@ about | text
 created_at | datetime | not null
 updated_at | datetime | not null
 
+* index on username, unique: true
+* index on session_token, unique: true
 * has_many bookings
 * has_many nests through bookings
 * has_many hosts through nests
 * has_many listings
 * has_many listing_bookings through listings
 * has_many customers through listing_bookings
+* has_many reviews, as reviewable
 
 
 ## Listings
@@ -31,19 +34,21 @@ updated_at | datetime | not null
 id | integer | not null, primary key
 title | string | not null, unique, indexed
 price | float | not null
-description | text
+description | text | not null
 owner_id | integer | not null
-max_guests | integer
-num_beds | integer
-num_bathrooms | integer
-street_address | string
-location | string
-zip_code | integer
-lat | float
-lon | float
+max_guests | integer | not null
+num_beds | integer | not null
+num_bathrooms | integer | not null
+street_address | string | not null
+location | string | not null
+zip_code | integer | not null
+lat | float | not null
+lon | float | not null
 
+* index on title, unique: true
 * has_many bookings
 * belongs_to owner
+* has_many reviews, as reviewable
 
 ## Bookings
 | column name | data type | details |
@@ -57,17 +62,18 @@ end_date | date | not null
 * belongs_to listings
 * belongs_to nomad
 
-## Reviews (of listings)
+## Reviews
 | column name | data type | details |
 | ----------- | --------- | ------- |
 id | integer | not null, primary key
 author_id | integer | not null
-listing_id | integer | not null
+reviewable_id | integer | not null
+reviewable_type | string | not null
 score | integer | not null, inclusion (0, 1, 2, 3, 4, 5)
 review | text | not null, min characters
 
-* combo index author_id/listing_id, unique true
+* add_index reviews, [reviewable_type, reviewable_id], unique true
 * belongs_to author
-* belongs_to listing
+* belongs_to reviewable, polymorphic: true
 
 
