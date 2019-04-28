@@ -34,7 +34,9 @@ updated_at | datetime | not null
 id | integer | not null, primary key
 title | string | not null, unique, indexed
 price | float | not null
+location | string | not null, inclusion (list of locations)
 description | text | not null
+type | string | not null, inclusion (list of types)
 owner_id | integer | not null
 max_guests | integer | not null
 num_beds | integer | not null
