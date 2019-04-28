@@ -23,8 +23,10 @@
       40: {
         title: 'A mountain retreat',
         price: 25,
+        location: 'Sequoia NP',
         description: 'A cute tent amonst the sequoias',
         owner_id: 14,
+        type: 'tent',
         max_guests: 3,
         num_beds: 1,
         num_bathrooms: 0,
@@ -33,8 +35,10 @@
       121: {
         title: 'Island Oasis',
         price: 40,
+        location: 'Santa Cruz NP',
         description: 'Come stay at our lovely shack on the beach of Santa Cruz island',
         owner_id: 126,
+        type: 'shack',
         max_guests: 5,
         num_beds: 0,
         num_bathrooms: 1,
