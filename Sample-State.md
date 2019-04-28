@@ -61,7 +61,19 @@
     }
   },
   ui: {
-    loading: true / false
+    loading: true / false,
+    filters: {
+      bounds: {
+        northEast: {
+          lat: 37.87543,
+          lng: 127.874532
+        },
+        southWest: {
+          lat: 37.17543,
+          lng: 127.274532
+        }
+      }
+    }
   },
   errors: {
     login: ['Username cant be blank']
