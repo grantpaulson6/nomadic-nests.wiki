@@ -4,12 +4,13 @@
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
+id | integer | not null, primary key
 username | text | not null, unique, indexed
 password_digest | text | not null
 session_token | text | not null
 first_name | text | not null
 last_name | text | not null
-email | text
+email | text | not null, unique, indexed
 gender | text | inclusion (male, female, other)
 birthdate | date
 about | text
