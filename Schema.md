@@ -5,7 +5,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 id | integer | not null, primary key
-username | text | not null, unique, indexed
+username | string | not null, unique, indexed
 password_digest | string | not null
 session_token | string | not null, unique, indexed
 first_name | string | not null
@@ -19,6 +19,7 @@ updated_at | datetime | not null
 
 * index on username, unique: true
 * index on session_token, unique: true
+* index on email, unique: true
 * has_many bookings
 * has_many nests through bookings
 * has_many hosts through nests
