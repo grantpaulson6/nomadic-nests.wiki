@@ -2,7 +2,7 @@
 
 1. ### User Authentication (4/30/19, 1 day)
   * signup, login, and logout capabilities
-  * protected routes (for bookings)
+  * protected routes (later, for bookings)
 2. ### Hosting on Heroku (4/30/19, 1 day)
 3. ### Listings (5/1/19, 1 day)
   * users can view a listings index
