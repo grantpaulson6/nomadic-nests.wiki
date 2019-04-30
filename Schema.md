@@ -35,7 +35,7 @@ updated_at | datetime | not null
 id | integer | not null, primary key
 title | string | not null, unique, indexed
 price | float | not null
-location | string | not null, inclusion (list of locations)
+location_id | integer | not null, inclusion (list of locations)
 description | text | not null
 type | string | not null, inclusion (list of types)
 owner_id | integer | not null
@@ -43,15 +43,25 @@ max_guests | integer | not null
 num_beds | integer | not null
 num_bathrooms | integer | not null
 street_address | string | not null
-location | string | not null
 zip_code | integer | not null
 lat | float | not null
-lon | float | not null
+lng | float | not null
 
 * index on title, unique: true
 * has_many bookings
+* belongs_to location
 * belongs_to owner
 * has_many reviews, as reviewable
+
+## Locations
+| column name | data type | details |
+| ----------- | --------- | ------- |
+id | integer | not null, primary key
+name | string | not null
+lat | float | not null
+lng | float | not null
+
+* has_many listings
 
 ## Bookings
 | column name | data type | details |
