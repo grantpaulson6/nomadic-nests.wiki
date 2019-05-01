@@ -8,6 +8,7 @@
 2. ### Hosting on Heroku (4/30/19, 1 day)
 3. ### Listings (5/1/19, 1 day)
   * users can view a listings index
+  * images associated with listings
   * logged in users can add a listing
 4. ### Search functionality for listings, including map display (5/4/19, 3 days)
   * users can view a map displaying listings, which auto-filters listings
